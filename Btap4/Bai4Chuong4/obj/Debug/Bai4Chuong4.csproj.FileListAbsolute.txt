@@ -1,0 +1,10 @@
+C:\Users\HIEU\Desktop\Code Pro\C#\Bai4Chuong4\Bai4Chuong4\bin\Debug\Bai4Chuong4.exe.config
+C:\Users\HIEU\Desktop\Code Pro\C#\Bai4Chuong4\Bai4Chuong4\bin\Debug\Bai4Chuong4.exe
+C:\Users\HIEU\Desktop\Code Pro\C#\Bai4Chuong4\Bai4Chuong4\bin\Debug\Bai4Chuong4.pdb
+C:\Users\HIEU\Desktop\Code Pro\C#\Bai4Chuong4\Bai4Chuong4\obj\Debug\Bai4Chuong4.csproj.AssemblyReference.cache
+C:\Users\HIEU\Desktop\Code Pro\C#\Bai4Chuong4\Bai4Chuong4\obj\Debug\Bai4Chuong4.formMain.resources
+C:\Users\HIEU\Desktop\Code Pro\C#\Bai4Chuong4\Bai4Chuong4\obj\Debug\Bai4Chuong4.Properties.Resources.resources
+C:\Users\HIEU\Desktop\Code Pro\C#\Bai4Chuong4\Bai4Chuong4\obj\Debug\Bai4Chuong4.csproj.GenerateResource.cache
+C:\Users\HIEU\Desktop\Code Pro\C#\Bai4Chuong4\Bai4Chuong4\obj\Debug\Bai4Chuong4.csproj.CoreCompileInputs.cache
+C:\Users\HIEU\Desktop\Code Pro\C#\Bai4Chuong4\Bai4Chuong4\obj\Debug\Bai4Chuong4.exe
+C:\Users\HIEU\Desktop\Code Pro\C#\Bai4Chuong4\Bai4Chuong4\obj\Debug\Bai4Chuong4.pdb

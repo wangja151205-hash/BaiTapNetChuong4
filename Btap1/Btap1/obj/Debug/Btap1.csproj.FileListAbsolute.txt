@@ -1,0 +1,11 @@
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\obj\Debug\Btap1.csproj.AssemblyReference.cache
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\obj\Debug\Btap1.Form1.resources
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\obj\Debug\Btap1.Properties.Resources.resources
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\obj\Debug\Btap1.csproj.GenerateResource.cache
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\obj\Debug\Btap1.csproj.CoreCompileInputs.cache
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\bin\Debug\Btap1.exe.config
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\bin\Debug\Btap1.exe
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\bin\Debug\Btap1.pdb
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\obj\Debug\Btap1.exe
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\obj\Debug\Btap1.pdb
+C:\Users\donam\OneDrive\Tài liệu\Lập trình NET\BTAP CHUONG 4\Btap1\Btap1\obj\Debug\Btap1.exe.config
